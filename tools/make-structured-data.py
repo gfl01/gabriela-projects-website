@@ -48,6 +48,23 @@ BUSINESS = {
         "opens": "09:00",
         "closes": "17:00",
     }],
+    "hasCredential": [
+        {
+            "@type": "EducationalOccupationalCredential",
+            "name": "New Jersey Home Improvement Contractor Registration",
+            "credentialCategory": "registration",
+            "identifier": "13VH14400800",
+            "recognizedBy": {"@type": "GovernmentOrganization", "name": "New Jersey Division of Consumer Affairs"},
+        },
+        {
+            "@type": "EducationalOccupationalCredential",
+            "name": "New York City Home Improvement Contractor License",
+            "credentialCategory": "license",
+            "identifier": "2140040-DCWP",
+            "recognizedBy": {"@type": "GovernmentOrganization",
+                             "name": "New York City Department of Consumer and Worker Protection"},
+        },
+    ],
     "founder": {"@type": "Person", "name": "Gabriela Flores"},
     "areaServed": [
         *({"@type": "City", "name": f"{town}, NJ"} for town in (

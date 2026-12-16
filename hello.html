@@ -131,6 +131,8 @@ textarea{min-height:110px; resize:vertical}
 :root[data-theme="dark"] .form-error{color:#E8907F}
 
 footer{border-top:1px solid var(--line); padding-block:28px 40px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:14px; color:var(--muted)}
+footer .creds{flex-basis:100%; display:flex; flex-wrap:wrap; gap:4px 28px; margin:4px 0 0; padding-top:14px; border-top:1px solid var(--line)}
+footer .creds b{font-weight:500; color:var(--ink); white-space:nowrap}
 
 @media (max-width:760px){
   .hero,.quote{grid-template-columns:1fr}
@@ -251,6 +253,7 @@ footer{border-top:1px solid var(--line); padding-block:28px 40px; display:flex; 
   <footer>
     <span>Gabriela Projects LLC · Glen Ridge, NJ · Serving NJ &amp; NYC</span>
     <a href="https://gabrielaprojects.com">gabrielaprojects.com</a>
+    <p class="creds"><span>NJ Home Improvement Contractor Reg. No. <b>13VH14400800</b></span><span>NYC Dept. of Consumer and Worker Protection License No. <b>2140040-DCWP</b></span></p>
   </footer>
 </div>
 <script>
@@ -349,6 +352,28 @@ footer{border-top:1px solid var(--line); padding-block:28px 40px; display:flex; 
           ],
           "opens": "09:00",
           "closes": "17:00"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "New Jersey Home Improvement Contractor Registration",
+          "credentialCategory": "registration",
+          "identifier": "13VH14400800",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "New Jersey Division of Consumer Affairs"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "New York City Home Improvement Contractor License",
+          "credentialCategory": "license",
+          "identifier": "2140040-DCWP",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "New York City Department of Consumer and Worker Protection"
+          }
         }
       ],
       "founder": {

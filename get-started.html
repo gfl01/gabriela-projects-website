@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/common/favicon.svg">
-  <link rel="stylesheet" href="css/style.css?v=22">
+  <link rel="stylesheet" href="css/style.css?v=23">
 </head>
 <body>
 
@@ -323,6 +323,7 @@
       <div class="form-group form-submit">
         <button type="submit" class="btn-submit" id="submitBtn">Request my free consultation</button>
         <p class="form-reassure">Your first consultation is free. We'll get back to you within one business day.</p>
+        <p class="form-license">NJ Home Improvement Contractor <span>Reg. No. 13VH14400800</span><br>NYC DCWP Home Improvement Contractor <span>License No. 2140040-DCWP</span></p>
       </div>
     </form>
 
@@ -363,6 +364,18 @@
             </svg>
           </a>
         </div>
+      </div>
+    </div>
+    <div class="footer-credentials" aria-label="Contractor license numbers">
+      <div class="credential">
+        <h4>New Jersey</h4>
+        <p>New Jersey Division of Consumer Affairs<br>Home Improvement Contractor Registration</p>
+        <p class="credential-number">No. 13VH14400800</p>
+      </div>
+      <div class="credential">
+        <h4>New York City</h4>
+        <p>NYC Department of Consumer and Worker Protection<br>Home Improvement Contractor License</p>
+        <p class="credential-number">No. 2140040-DCWP</p>
       </div>
     </div>
     <div class="footer-bottom">
@@ -478,6 +491,28 @@
           ],
           "opens": "09:00",
           "closes": "17:00"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "New Jersey Home Improvement Contractor Registration",
+          "credentialCategory": "registration",
+          "identifier": "13VH14400800",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "New Jersey Division of Consumer Affairs"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "New York City Home Improvement Contractor License",
+          "credentialCategory": "license",
+          "identifier": "2140040-DCWP",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "New York City Department of Consumer and Worker Protection"
+          }
         }
       ],
       "founder": {
